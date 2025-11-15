@@ -1,5 +1,5 @@
 class User {
-    skills: string[];
+    skills: string[] = [];
 
     addSkill(skill: string) : void;
     addSkill(skills: string[]) : void;
@@ -11,3 +11,10 @@ class User {
         }
     }
 }
+
+const user = new User();
+
+user.addSkill('C++')
+user.addSkill(['Java', 'C'])
+
+console.log(user);
